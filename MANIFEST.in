@@ -1,0 +1,3 @@
+include README.md
+include dataset.csv
+recursive-include src/cafe_hub/assets *

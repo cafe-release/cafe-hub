@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-error.log*
+
+# Local environments
+.venv/
+venv/
+.env
+.env.*
+
+# Large local dataset/cache files
+*.h5ad
+*.h5
+*.hdf5
+*.loom
+*.zarr/
+*.cxg/
+data/
+datasets/
+.cafe/
+
+# Generated source maps
+*.map

@@ -1,0 +1,10 @@
+*.h5ad binary
+*.h5 binary
+*.hdf5 binary
+*.loom binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+src/cafe_hub/assets/app.js linguist-generated=true
+frontend/package-lock.json linguist-generated=true

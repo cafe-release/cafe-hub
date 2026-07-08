@@ -1,0 +1,3 @@
+name,id,cell_num,gene_num,description,file_path,preview_path,sample_name_list,category,port
+Pancrease,101,3696,27998,"Mouse pancrease dataset, case study for scvelo",/root/PyCode/scRNA/data/Pancreas/endocrinogenesis_day15.h5ad,/root/PyCode/scRNA/data/Pancreas/endocrinogenesis_day15.png,[],public,10001
+BoneMarrow,102,5780,27876,"Mouse bonemarrow dataset, case study for palantir",/root/PyCode/scRNA/data/BoneMarrow/setty_bone_marrow.h5ad,/root/PyCode/scRNA/data/BoneMarrow/setty_bone_marrow.png,[],public,10002
